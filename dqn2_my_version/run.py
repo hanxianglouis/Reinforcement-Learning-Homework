@@ -405,11 +405,10 @@ def task_c() :
     run_experiment(task_code='task_c', replay=True, has_target_net=True, env_id="ALE/Breakout-v5")
     run_experiment(task_code='task_c', replay=False, has_target_net=True, env_id="ALE/Breakout-v5")
     run_experiment(task_code='task_c', replay=True, has_target_net=False, env_id="ALE/Breakout-v5")
-    run_experiment(task_code='task_c',double_dqn=False,multi_step_target=False, env_id="ALE/Breakout-v5")
     run_experiment(task_code='task_c',double_dqn=True,multi_step_target=False, env_id="ALE/Breakout-v5")
     run_experiment(task_code='task_c',double_dqn=False,multi_step_target=True, env_id="ALE/Breakout-v5")
 
 if __name__ == "__main__":
-    #task_a()
-    #task_b()
+    task_a()
+    task_b()
     task_c()
